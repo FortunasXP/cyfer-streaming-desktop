@@ -1,4 +1,4 @@
-# Cyfer for Windows
+# Cyfer for Desktop
 
 Films, series and anime in one native Windows app, with a player built for HDR and Dolby Vision.
 
